@@ -2,9 +2,9 @@
   "fundCode": "AAL",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 0.698606,
-  "lastDate": "2026-11-26",
-  "lastPrice": 3.781487,
-  "priceRowCount": 1340,
+  "lastDate": "2026-12-03",
+  "lastPrice": 3.803447,
+  "priceRowCount": 1345,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6725,7 +6725,32 @@
     {
       "date": "2026-11-26",
       "fundIndex": 541.2903696790465,
-      "benchIndex": 475.6621077445657
+      "benchIndex": 475.91029696753725
+    },
+    {
+      "date": "2026-11-27",
+      "fundIndex": 541.7023329315809,
+      "benchIndex": 476.6060223155779
+    },
+    {
+      "date": "2026-11-30",
+      "fundIndex": 542.811255557496,
+      "benchIndex": 477.27919819925796
+    },
+    {
+      "date": "2026-12-01",
+      "fundIndex": 543.3003724560053,
+      "benchIndex": 477.6479833567332
+    },
+    {
+      "date": "2026-12-02",
+      "fundIndex": 543.8748021059081,
+      "benchIndex": 478.07597938972503
+    },
+    {
+      "date": "2026-12-03",
+      "fundIndex": 544.4337723981758,
+      "benchIndex": 478.07597938972503
     }
   ]
 }

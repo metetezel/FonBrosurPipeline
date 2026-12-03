@@ -2,9 +2,9 @@
   "fundCode": "URA",
   "inceptionDate": "2024-12-11",
   "inceptionPrice": 1.001115,
-  "lastDate": "2026-11-26",
-  "lastPrice": 1.317304,
-  "priceRowCount": 492,
+  "lastDate": "2026-12-03",
+  "lastPrice": 1.484488,
+  "priceRowCount": 497,
   "droppedZeroRows": 22,
   "benchmarkComponents": [
     {
@@ -2485,7 +2485,32 @@
     {
       "date": "2026-11-26",
       "fundIndex": 131.5836841921258,
-      "benchIndex": 93.85544492123869
+      "benchIndex": 94.27982682549961
+    },
+    {
+      "date": "2026-11-27",
+      "fundIndex": 136.38832701537785,
+      "benchIndex": 98.17899181882194
+    },
+    {
+      "date": "2026-11-30",
+      "fundIndex": 139.72690450148087,
+      "benchIndex": 99.42219736369096
+    },
+    {
+      "date": "2026-12-01",
+      "fundIndex": 142.0528111156061,
+      "benchIndex": 101.62299954100692
+    },
+    {
+      "date": "2026-12-02",
+      "fundIndex": 146.7534698810826,
+      "benchIndex": 101.70133175321826
+    },
+    {
+      "date": "2026-12-03",
+      "fundIndex": 148.28346393770946,
+      "benchIndex": 101.70133175321826
     }
   ]
 }

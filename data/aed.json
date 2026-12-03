@@ -2,9 +2,9 @@
   "fundCode": "AED",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 11.119739,
-  "lastDate": "2026-11-26",
-  "lastPrice": 103.203995,
-  "priceRowCount": 1340,
+  "lastDate": "2026-12-03",
+  "lastPrice": 106.420191,
+  "priceRowCount": 1345,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6739,7 +6739,32 @@
     {
       "date": "2026-11-26",
       "fundIndex": 928.1152642161835,
-      "benchIndex": 856.7381993815764
+      "benchIndex": 857.9187403813226
+    },
+    {
+      "date": "2026-11-27",
+      "fundIndex": 932.8236660950406,
+      "benchIndex": 876.1466718700516
+    },
+    {
+      "date": "2026-11-30",
+      "fundIndex": 946.5406427255173,
+      "benchIndex": 875.8411403924463
+    },
+    {
+      "date": "2026-12-01",
+      "fundIndex": 947.0506457031051,
+      "benchIndex": 882.6857732947041
+    },
+    {
+      "date": "2026-12-02",
+      "fundIndex": 955.7135468737172,
+      "benchIndex": 879.1704718018675
+    },
+    {
+      "date": "2026-12-03",
+      "fundIndex": 957.0385689808008,
+      "benchIndex": 879.1704718018675
     }
   ]
 }

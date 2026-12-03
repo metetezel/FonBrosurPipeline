@@ -14,15 +14,15 @@
     ],
     [
       "Birim Fiyat (TL)",
-      "22,450680 TL"
+      "22,505664 TL"
     ],
     [
       "Birim Fiyat (USD)",
-      "0,443069 USD"
+      "0,442305 USD"
     ],
     [
       "Net Varlık Tutarı",
-      "231.669.937 TL"
+      "231.482.047 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -184,20 +184,24 @@
     "title": "Fon Portföy Dağılımı",
     "items": [
       {
-        "label": "Kamu Dış Borçlanma Araçları",
-        "pct": 72
+        "label": "Özel Sektör Dış Borçlanma Araçları",
+        "pct": 62
       },
       {
         "label": "Vadeli Mevduat (Döviz)",
         "pct": 24
       },
       {
+        "label": "Katılma Hesabı (Döviz)",
+        "pct": 11
+      },
+      {
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 4
+        "pct": 3
       }
     ]
   },
   "chartTitle": "ATA Eurobond Fonu vs. USD Mevduat",
   "chartCurrency": "USD",
-  "portfoyDagilimTarihi": "2026-11-26"
+  "portfoyDagilimTarihi": "2026-12-03"
 }

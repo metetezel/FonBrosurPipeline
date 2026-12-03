@@ -2,9 +2,9 @@
   "fundCode": "DGH",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 1.920647,
-  "lastDate": "2026-11-26",
-  "lastPrice": 11.897601,
-  "priceRowCount": 1340,
+  "lastDate": "2026-12-03",
+  "lastPrice": 11.983926,
+  "priceRowCount": 1345,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6718,7 +6718,32 @@
     {
       "date": "2026-11-26",
       "fundIndex": 619.4579743180293,
-      "benchIndex": 412.9645073910165
+      "benchIndex": 413.3287020451669
+    },
+    {
+      "date": "2026-11-27",
+      "fundIndex": 620.0848984743162,
+      "benchIndex": 414.4545918806977
+    },
+    {
+      "date": "2026-11-30",
+      "fundIndex": 622.0039392975389,
+      "benchIndex": 414.83091160480194
+    },
+    {
+      "date": "2026-12-01",
+      "fundIndex": 622.6502319270538,
+      "benchIndex": 415.2075727628815
+    },
+    {
+      "date": "2026-12-02",
+      "fundIndex": 623.2995443722871,
+      "benchIndex": 415.5845753549364
+    },
+    {
+      "date": "2026-12-03",
+      "fundIndex": 623.9525534884859,
+      "benchIndex": 415.5845753549364
     }
   ]
 }

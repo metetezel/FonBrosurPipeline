@@ -1202,5 +1202,91 @@
       "fiyat": 3.365212,
       "yatirimciSayi": 1100
     }
+  },
+  "2026-12-03": {
+    "AAL": {
+      "netVarlik": 1097694261.28,
+      "payAdet": 288605143,
+      "fiyat": 3.803447,
+      "yatirimciSayi": 3968
+    },
+    "AAS": {
+      "netVarlik": 8400625.34,
+      "payAdet": 652181,
+      "fiyat": 12.880819,
+      "yatirimciSayi": 112
+    },
+    "AAV": {
+      "netVarlik": 234582971.83,
+      "payAdet": 4186137,
+      "fiyat": 56.038054,
+      "yatirimciSayi": 1655
+    },
+    "AED": {
+      "netVarlik": 50602269.88,
+      "payAdet": 475495,
+      "fiyat": 106.420191,
+      "yatirimciSayi": 1185
+    },
+    "ANZ": {
+      "netVarlik": 231482047.11,
+      "payAdet": 10285502,
+      "fiyat": 22.505664,
+      "yatirimciSayi": 114
+    },
+    "AYA": {
+      "netVarlik": 595072824.8,
+      "payAdet": 38392917,
+      "fiyat": 15.499547,
+      "yatirimciSayi": 7683
+    },
+    "DGH": {
+      "netVarlik": 2133073752.07,
+      "payAdet": 177994566,
+      "fiyat": 11.983926,
+      "yatirimciSayi": 182
+    },
+    "JET": {
+      "netVarlik": 329723501.9,
+      "payAdet": 150553222,
+      "fiyat": 2.190079,
+      "yatirimciSayi": 13413
+    },
+    "PKF": {
+      "netVarlik": 269973212.54,
+      "payAdet": 62893166,
+      "fiyat": 4.292568,
+      "yatirimciSayi": 1241
+    },
+    "PKP": {
+      "netVarlik": 284454803.65,
+      "payAdet": 209035373,
+      "fiyat": 1.360797,
+      "yatirimciSayi": 42
+    },
+    "RTG": {
+      "netVarlik": 159628951.23,
+      "payAdet": 33034896,
+      "fiyat": 4.832131,
+      "yatirimciSayi": 3663
+    },
+    "TLZ": {
+      "netVarlik": 48251405.18,
+      "payAdet": 3123888,
+      "fiyat": 15.445946,
+      "yatirimciSayi": 695
+    },
+    "URA": {
+      "netVarlik": 327597280.77,
+      "payAdet": 220680312,
+      "fiyat": 1.484488,
+      "yatirimciSayi": 6204
+    },
+    "YLC": {
+      "netVarlik": 60903160.03,
+      "payAdet": 17544426,
+      "fiyat": 3.471368,
+      "yatirimciSayi": 1092
+    }
   }
 }

@@ -2,9 +2,9 @@
   "fundCode": "ANZ",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 3.004563,
-  "lastDate": "2026-11-26",
-  "lastPrice": 22.45068,
-  "priceRowCount": 1340,
+  "lastDate": "2026-12-03",
+  "lastPrice": 22.505664,
+  "priceRowCount": 1345,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6718,7 +6718,32 @@
     {
       "date": "2026-11-26",
       "fundIndex": 747.219479172179,
-      "benchIndex": 110.78588692992439
+      "benchIndex": 110.7951017946069
+    },
+    {
+      "date": "2026-11-27",
+      "fundIndex": 747.8235603646854,
+      "benchIndex": 110.82273036280283
+    },
+    {
+      "date": "2026-11-30",
+      "fundIndex": 748.7929525857836,
+      "benchIndex": 110.83193721455955
+    },
+    {
+      "date": "2026-12-01",
+      "fundIndex": 750.4654420626227,
+      "benchIndex": 110.84115207924208
+    },
+    {
+      "date": "2026-12-02",
+      "fundIndex": 748.9470182519054,
+      "benchIndex": 110.85035893099877
+    },
+    {
+      "date": "2026-12-03",
+      "fundIndex": 749.0494957170145,
+      "benchIndex": 110.85035893099877
     }
   ]
 }
