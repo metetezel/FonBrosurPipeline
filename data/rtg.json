@@ -2,9 +2,9 @@
   "fundCode": "RTG",
   "inceptionDate": "2022-11-02",
   "inceptionPrice": 0.979529,
-  "lastDate": "2026-12-03",
-  "lastPrice": 4.832131,
-  "priceRowCount": 1028,
+  "lastDate": "2026-12-10",
+  "lastPrice": 4.682414,
+  "priceRowCount": 1033,
   "droppedZeroRows": 15,
   "benchmarkComponents": [
     {
@@ -5165,7 +5165,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 493.3116834723628,
-      "benchIndex": 154.62445439732608
+      "benchIndex": 153.66204418287987
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 494.09849019273554,
+      "benchIndex": 152.72122796238082
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 483.12872819487734,
+      "benchIndex": 151.27227096852457
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 470.1430993875628,
+      "benchIndex": 152.3024181324051
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 472.08056116766323,
+      "benchIndex": 153.54861888835725
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 478.0270926128782,
+      "benchIndex": 153.54861888835725
     }
   ]
 }

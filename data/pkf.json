@@ -2,9 +2,9 @@
   "fundCode": "PKF",
   "inceptionDate": "2023-04-13",
   "inceptionPrice": 0.965556,
-  "lastDate": "2026-12-03",
-  "lastPrice": 4.292568,
-  "priceRowCount": 912,
+  "lastDate": "2026-12-10",
+  "lastPrice": 4.407965,
+  "priceRowCount": 917,
   "droppedZeroRows": 12,
   "benchmarkComponents": [
     {
@@ -4585,7 +4585,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 444.56955370791553,
-      "benchIndex": 452.7280352786897
+      "benchIndex": 462.30406113372266
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 451.1486646036067,
+      "benchIndex": 457.86263930270843
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 445.0574591219981,
+      "benchIndex": 469.545050121698
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 455.86387532157636,
+      "benchIndex": 469.0164361248472
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 456.9598241842006,
+      "benchIndex": 469.7200747945131
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 456.5209060893412,
+      "benchIndex": 469.7200747945131
     }
   ]
 }

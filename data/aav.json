@@ -2,9 +2,9 @@
   "fundCode": "AAV",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 4.480865,
-  "lastDate": "2026-12-03",
-  "lastPrice": 56.038054,
-  "priceRowCount": 1345,
+  "lastDate": "2026-12-10",
+  "lastPrice": 54.824324,
+  "priceRowCount": 1350,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6743,7 +6743,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 1250.6079518128756,
-      "benchIndex": 900.2640245287305
+      "benchIndex": 882.4831283864897
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 1230.2139877010356,
+      "benchIndex": 885.2600499659325
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 1234.6026046310255,
+      "benchIndex": 866.7134421336103
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 1211.404182005037,
+      "benchIndex": 864.5193212420104
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 1208.9182557385684,
+      "benchIndex": 877.2131825703254
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 1223.5209942723113,
+      "benchIndex": 877.2131825703254
     }
   ]
 }

@@ -2,9 +2,9 @@
   "fundCode": "TLZ",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 1.42237,
-  "lastDate": "2026-12-03",
-  "lastPrice": 15.445946,
-  "priceRowCount": 1345,
+  "lastDate": "2026-12-10",
+  "lastPrice": 15.128027,
+  "priceRowCount": 1350,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6743,7 +6743,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 1085.930243185669,
-      "benchIndex": 900.2640245287305
+      "benchIndex": 882.4831283864897
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 1062.5105985081238,
+      "benchIndex": 885.2600499659325
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 1067.9097562518896,
+      "benchIndex": 866.7134421336103
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 1041.4158763191012,
+      "benchIndex": 864.5193212420104
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 1044.049087087045,
+      "benchIndex": 877.2131825703254
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 1063.5788859438824,
+      "benchIndex": 877.2131825703254
     }
   ]
 }

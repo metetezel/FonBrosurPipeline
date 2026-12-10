@@ -2,9 +2,9 @@
   "fundCode": "YLC",
   "inceptionDate": "2022-02-11",
   "inceptionPrice": 1.018844,
-  "lastDate": "2026-12-03",
-  "lastPrice": 3.471368,
-  "priceRowCount": 1208,
+  "lastDate": "2026-12-10",
+  "lastPrice": 3.374507,
+  "priceRowCount": 1213,
   "droppedZeroRows": 15,
   "benchmarkComponents": [
     {
@@ -6065,7 +6065,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 340.71634126519854,
-      "benchIndex": 237.21860469118187
+      "benchIndex": 236.43072784723805
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 338.6097380953315,
+      "benchIndex": 234.44409434410198
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 338.8867186733199,
+      "benchIndex": 231.40331836414006
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 335.61192881343953,
+      "benchIndex": 230.13557145280976
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 332.3424390780139,
+      "benchIndex": 228.8004671947174
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 331.20939025012655,
+      "benchIndex": 228.8004671947174
     }
   ]
 }

@@ -2,9 +2,9 @@
   "fundCode": "AYA",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 2.418386,
-  "lastDate": "2026-12-03",
-  "lastPrice": 15.499547,
-  "priceRowCount": 1345,
+  "lastDate": "2026-12-10",
+  "lastPrice": 15.18412,
+  "priceRowCount": 1350,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6743,7 +6743,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 640.9045950481024,
-      "benchIndex": 906.2675644294345
+      "benchIndex": 880.9669038401489
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 629.5581433236878,
+      "benchIndex": 885.656511761157
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 632.6190690816106,
+      "benchIndex": 868.3926671254513
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 620.1982231124395,
+      "benchIndex": 867.0181320996674
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 621.0578460179642,
+      "benchIndex": 875.3890322169909
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 627.8617226530422,
+      "benchIndex": 875.3890322169909
     }
   ]
 }

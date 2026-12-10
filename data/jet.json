@@ -2,9 +2,9 @@
   "fundCode": "JET",
   "inceptionDate": "2024-04-29",
   "inceptionPrice": 1.00392,
-  "lastDate": "2026-12-03",
-  "lastPrice": 2.190079,
-  "priceRowCount": 652,
+  "lastDate": "2026-12-10",
+  "lastPrice": 2.237702,
+  "priceRowCount": 657,
   "droppedZeroRows": 10,
   "benchmarkComponents": [
     {
@@ -3285,7 +3285,32 @@
     {
       "date": "2026-12-03",
       "fundIndex": 218.15274125428323,
-      "benchIndex": 182.4167405862265
+      "benchIndex": 181.232928791796
+    },
+    {
+      "date": "2026-12-04",
+      "fundIndex": 220.48509841421628,
+      "benchIndex": 182.43536008985507
+    },
+    {
+      "date": "2026-12-07",
+      "fundIndex": 222.64921507689857,
+      "benchIndex": 181.6711162719717
+    },
+    {
+      "date": "2026-12-08",
+      "fundIndex": 219.76541955534304,
+      "benchIndex": 181.44470374495714
+    },
+    {
+      "date": "2026-12-09",
+      "fundIndex": 217.7216312056738,
+      "benchIndex": 185.57128906497007
+    },
+    {
+      "date": "2026-12-10",
+      "fundIndex": 222.89644593194677,
+      "benchIndex": 185.57128906497007
     }
   ]
 }
