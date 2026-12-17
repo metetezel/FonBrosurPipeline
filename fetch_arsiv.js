@@ -171,6 +171,7 @@ async function main() {
     console.log('Benchmark serileri çekiliyor...');
     const bench = oku(BENCH_PATH);
     let toplam = 0;
+    const basarisiz = [];
     for (const sembol of Object.keys(bench).sort()) {
       const tip = kaynakTipi(sembol);
       try {
@@ -184,10 +185,18 @@ async function main() {
         console.log(`  ${sembol.padEnd(16)} ${tip.padEnd(6)} +${String(eklenen).padStart(3)} satır  (son: ${son[0]})`);
       } catch (e) {
         console.warn(`  ${sembol.padEnd(16)} ${tip.padEnd(6)} HATA: ${e.message}`);
+        basarisiz.push(sembol);
       }
     }
+    // Basarili serilerin ilerlemesi kaybolmasin: once yaz, sonra hata varsa turu durdur.
     if (!dene) fs.writeFileSync(BENCH_PATH, JSON.stringify(bench));
     console.log(`  toplam ${toplam} yeni benchmark satırı`);
+    if (basarisiz.length) {
+      // 17.12.2026: 3 Nasdaq serisi bir ay boyunca sessizce dondu, cunku hata sadece uyariydi.
+      console.error(`\nHATA: ${basarisiz.length} ölçüt serisi çekilemedi: ${basarisiz.join(', ')}`);
+      console.error('Bu fonların ölçüt rakamları bayat kalırdı; tur durduruldu. Nedenini giderip turu tekrarlayın.');
+      process.exit(1);
+    }
   }
 }
 
