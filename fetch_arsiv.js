@@ -99,8 +99,15 @@ async function nasdaqEndeks(sembol, baslangic) {
   return (json.aaData || [])
     .filter(r => r.Value != null)
     .map(r => {
-      const ms = Number(/\/Date\((\d+)\)\//.exec(r.TimeStamp)[1]);
-      return [new Date(ms).toISOString().slice(0, 10), Number(r.Value)];
+      // Nasdaq TimeStamp'i once "/Date(ms)/" veriyordu, Kasim 2026'dan beri ISO
+      // ("2026-12-16T00:00:00", saat dilimsiz). Ikisini de kabul et; taninmayan
+      // bicimde sessizce null[1] patlamasin, acik hata versin.
+      const ts = String(r.TimeStamp);
+      const m = /\/Date\((-?\d+)\)\//.exec(ts);
+      const gun = m ? new Date(Number(m[1])).toISOString().slice(0, 10)
+                    : (/^\d{4}-\d{2}-\d{2}/.exec(ts) || [])[0];
+      if (!gun) throw new Error(`Nasdaq ${sembol}: tanınmayan TimeStamp biçimi: ${ts}`);
+      return [gun, Number(r.Value)];
     });
 }
 

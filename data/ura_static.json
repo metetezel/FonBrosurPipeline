@@ -13,7 +13,7 @@
     ],
     [
       "Net Varlık Tutarı",
-      "317.507.996 TL"
+      "298.936.091 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -97,12 +97,12 @@
     },
     {
       "label": "Yatırım Fonu",
-      "pct": 12
+      "pct": 13
     },
     {
       "label": "Vadeli Mevduat (TL)",
-      "pct": 2
+      "pct": 1
     }
   ],
-  "portfoyDagilimTarihi": "2026-12-10"
+  "portfoyDagilimTarihi": "2026-12-17"
 }

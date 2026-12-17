@@ -2,9 +2,9 @@
   "fundCode": "PKP",
   "inceptionDate": "2026-01-15",
   "inceptionPrice": 1.001046,
-  "lastDate": "2026-12-10",
-  "lastPrice": 1.369015,
-  "priceRowCount": 227,
+  "lastDate": "2026-12-17",
+  "lastPrice": 1.377365,
+  "priceRowCount": 232,
   "droppedZeroRows": 45,
   "benchmarkComponents": [
     {
@@ -1153,7 +1153,32 @@
     {
       "date": "2026-12-10",
       "fundIndex": 136.758450660609,
-      "benchIndex": 132.6452999700409
+      "benchIndex": 132.75591975238626
+    },
+    {
+      "date": "2026-12-11",
+      "fundIndex": 136.87672694361697,
+      "benchIndex": 133.08833109595034
+    },
+    {
+      "date": "2026-12-14",
+      "fundIndex": 137.2301572555107,
+      "benchIndex": 133.19974588204153
+    },
+    {
+      "date": "2026-12-15",
+      "fundIndex": 137.34863332953728,
+      "benchIndex": 133.31125561797285
+    },
+    {
+      "date": "2026-12-16",
+      "fundIndex": 137.47180449250084,
+      "benchIndex": 133.42285708510556
+    },
+    {
+      "date": "2026-12-17",
+      "fundIndex": 137.59257816324123,
+      "benchIndex": 133.42285708510556
     }
   ]
 }

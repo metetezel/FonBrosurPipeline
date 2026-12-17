@@ -2,9 +2,9 @@
   "fundCode": "AAS",
   "inceptionDate": "2021-08-02",
   "inceptionPrice": 3.412894,
-  "lastDate": "2026-12-10",
-  "lastPrice": 12.666844,
-  "priceRowCount": 1350,
+  "lastDate": "2026-12-17",
+  "lastPrice": 12.151679,
+  "priceRowCount": 1355,
   "droppedZeroRows": 0,
   "benchmarkComponents": [
     {
@@ -6768,6 +6768,31 @@
     {
       "date": "2026-12-10",
       "fundIndex": 371.14671595426046,
+      "benchIndex": null
+    },
+    {
+      "date": "2026-12-11",
+      "fundIndex": 369.0392962687971,
+      "benchIndex": null
+    },
+    {
+      "date": "2026-12-14",
+      "fundIndex": 360.5551476254463,
+      "benchIndex": null
+    },
+    {
+      "date": "2026-12-15",
+      "fundIndex": 363.14711209899866,
+      "benchIndex": null
+    },
+    {
+      "date": "2026-12-16",
+      "fundIndex": 359.07901036481064,
+      "benchIndex": null
+    },
+    {
+      "date": "2026-12-17",
+      "fundIndex": 356.0520484960857,
       "benchIndex": null
     }
   ]

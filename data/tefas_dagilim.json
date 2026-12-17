@@ -1,154 +1,164 @@
 {
-  "cekildi": "2026-12-10T07:13:35.632Z",
-  "tarih": "2026-12-10",
+  "cekildi": "2026-12-17T08:37:06.505Z",
+  "tarih": "2026-12-17",
   "fonlar": {
     "AAL": [
       {
         "kod": "tr",
         "label": "Ters Repo",
-        "pct": 51.25
-      },
-      {
-        "kod": "vmtl",
-        "label": "Vadeli Mevduat (TL)",
-        "pct": 16.16
+        "pct": 58.44
       },
       {
         "kod": "dt",
         "label": "Devlet Tahvili",
-        "pct": 15.51
+        "pct": 14.65
+      },
+      {
+        "kod": "vmtl",
+        "label": "Vadeli Mevduat (TL)",
+        "pct": 14.33
       },
       {
         "kod": "tpp",
         "label": "Takasbank Para Piyasası",
-        "pct": 12.72
+        "pct": 4.28
+      },
+      {
+        "kod": "khtl",
+        "label": "Katılma Hesabı (TL)",
+        "pct": 4.26
       },
       {
         "kod": "fb",
         "label": "Finansman Bonosu",
-        "pct": 3.05
+        "pct": 2.81
       },
       {
         "kod": "ost",
         "label": "Özel Sektör Tahvili",
-        "pct": 1.31
+        "pct": 1.23
       }
     ],
     "AAS": [
       {
         "kod": "yhs",
         "label": "Yabancı Hisse Senedi",
-        "pct": 69.59
+        "pct": 69.43
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 30.41
+        "pct": 29.71
+      },
+      {
+        "kod": "vint",
+        "label": "Vadeli İşlemler Nakit Teminatı",
+        "pct": 0.86
       }
     ],
     "AAV": [
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 84.35
-      },
-      {
-        "kod": "vint",
-        "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 10.86
+        "pct": 87.73
       },
       {
         "kod": "tr",
         "label": "Ters Repo",
-        "pct": 4.79
+        "pct": 9.27
+      },
+      {
+        "kod": "vint",
+        "label": "Vadeli İşlemler Nakit Teminatı",
+        "pct": 3
       }
     ],
     "AED": [
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 58.47
+        "pct": 58.28
       },
       {
         "kod": "tpp",
         "label": "Takasbank Para Piyasası",
-        "pct": 17.96
+        "pct": 18.06
+      },
+      {
+        "kod": "vint",
+        "label": "Vadeli İşlemler Nakit Teminatı",
+        "pct": 13.58
       },
       {
         "kod": "dt",
         "label": "Devlet Tahvili",
-        "pct": 10.01
-      },
-      {
-        "kod": "vint",
-        "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 8.76
-      },
-      {
-        "kod": "fb",
-        "label": "Finansman Bonosu",
-        "pct": 4.8
+        "pct": 10.08
       }
     ],
     "ANZ": [
       {
-        "kod": "kibd",
-        "label": "Kamu Dış Borçlanma Araçları",
-        "pct": 38.53
-      },
-      {
         "kod": "vmd",
         "label": "Vadeli Mevduat (Döviz)",
-        "pct": 32.16
+        "pct": 43.32
+      },
+      {
+        "kod": "kibd",
+        "label": "Kamu Dış Borçlanma Araçları",
+        "pct": 31.04
       },
       {
         "kod": "khd",
         "label": "Katılma Hesabı (Döviz)",
-        "pct": 28.92
+        "pct": 25.31
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 0.39
+        "pct": 0.33
       }
     ],
     "AYA": [
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 92.78
-      },
-      {
-        "kod": "yyf",
-        "label": "Yatırım Fonu",
-        "pct": 3.26
+        "pct": 89.28
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 2.41
+        "pct": 4.45
+      },
+      {
+        "kod": "yyf",
+        "label": "Yatırım Fonu",
+        "pct": 3.31
       },
       {
         "kod": "tr",
         "label": "Ters Repo",
-        "pct": 1.55
+        "pct": 2.96
       }
     ],
     "DGH": [
       {
         "kod": "tr",
         "label": "Ters Repo",
-        "pct": 76.58
+        "pct": 75.41
       },
       {
         "kod": "tpp",
         "label": "Takasbank Para Piyasası",
-        "pct": 12.02
+        "pct": 9.67
       },
       {
         "kod": "vmtl",
         "label": "Vadeli Mevduat (TL)",
-        "pct": 8.72
+        "pct": 7.39
+      },
+      {
+        "kod": "khtl",
+        "label": "Katılma Hesabı (TL)",
+        "pct": 4.85
       },
       {
         "kod": "osks",
@@ -170,51 +180,51 @@
       {
         "kod": "yhs",
         "label": "Yabancı Hisse Senedi",
-        "pct": 71.48
+        "pct": 70.52
       },
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 20.27
+        "pct": 21.23
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 7.44
+        "pct": 7.65
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 0.81
+        "pct": 0.6
       }
     ],
     "PKF": [
       {
         "kod": "km",
         "label": "Kıymetli Madenler",
-        "pct": 82.52
+        "pct": 82.57
       },
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 11.54
+        "pct": 11.43
       },
       {
         "kod": "khtl",
         "label": "Katılma Hesabı (TL)",
-        "pct": 5.94
+        "pct": 6
       }
     ],
     "PKP": [
       {
         "kod": "btas",
         "label": "BİST Taahhütlü Satım",
-        "pct": 59.82
+        "pct": 95.06
       },
       {
         "kod": "khtl",
         "label": "Katılma Hesabı (TL)",
-        "pct": 38.58
+        "pct": 3.34
       },
       {
         "kod": "osks",
@@ -226,105 +236,105 @@
       {
         "kod": "yhs",
         "label": "Yabancı Hisse Senedi",
-        "pct": 66.71
+        "pct": 67.02
       },
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 19.96
+        "pct": 20.05
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 12.82
+        "pct": 12.91
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 0.51
+        "pct": 0.02
       }
     ],
     "TLZ": [
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 90.36
+        "pct": 91.09
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 9.64
+        "pct": 8.91
       }
     ],
     "URA": [
       {
         "kod": "yhs",
         "label": "Yabancı Hisse Senedi",
-        "pct": 65.09
+        "pct": 66.34
       },
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 19.9
+        "pct": 19.82
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 12.44
+        "pct": 12.54
       },
       {
         "kod": "vmtl",
         "label": "Vadeli Mevduat (TL)",
-        "pct": 2.24
+        "pct": 1.18
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 0.33
+        "pct": 0.12
       }
     ],
     "YLC": [
       {
         "kod": "yhs",
         "label": "Yabancı Hisse Senedi",
-        "pct": 68.17
+        "pct": 65.26
       },
       {
         "kod": "hs",
         "label": "Hisse Senedi",
-        "pct": 24.81
+        "pct": 26.47
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 6.54
+        "pct": 7.75
       },
       {
         "kod": "yyf",
         "label": "Yatırım Fonu",
-        "pct": 0.48
+        "pct": 0.52
       }
     ],
     "UANZ": [
       {
-        "kod": "kibd",
-        "label": "Kamu Dış Borçlanma Araçları",
-        "pct": 38.53
-      },
-      {
         "kod": "vmd",
         "label": "Vadeli Mevduat (Döviz)",
-        "pct": 32.16
+        "pct": 43.32
+      },
+      {
+        "kod": "kibd",
+        "label": "Kamu Dış Borçlanma Araçları",
+        "pct": 31.04
       },
       {
         "kod": "khd",
         "label": "Katılma Hesabı (Döviz)",
-        "pct": 28.92
+        "pct": 25.31
       },
       {
         "kod": "vint",
         "label": "Vadeli İşlemler Nakit Teminatı",
-        "pct": 0.39
+        "pct": 0.33
       }
     ]
   }
