@@ -14,7 +14,7 @@
     ],
     [
       "Net Varlık Tutarı",
-      "7.716.560 TL"
+      "8.604.400 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -74,11 +74,11 @@
     "items": [
       {
         "label": "Yabancı Hisse Senedi",
-        "pct": 69
+        "pct": 71
       },
       {
         "label": "Yatırım Fonu",
-        "pct": 30
+        "pct": 28
       },
       {
         "label": "Diğer",
@@ -87,5 +87,5 @@
     ]
   },
   "extraNote": "*20.01.2025 fon dönüşümü itibariyle",
-  "portfoyDagilimTarihi": "2026-12-17"
+  "portfoyDagilimTarihi": "2026-12-28"
 }

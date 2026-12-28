@@ -14,15 +14,15 @@
     ],
     [
       "Birim Fiyat (TL)",
-      "22,636300 TL"
+      "22,804665 TL"
     ],
     [
       "Birim Fiyat (USD)",
-      "0,441232 USD"
+      "0,441531 USD"
     ],
     [
       "Net Varlık Tutarı",
-      "232.277.460 TL"
+      "247.457.547 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -81,26 +81,26 @@
     "rows": [
       [
         "Ortalama Getiri",
-        "%7,39"
+        "%5,58"
       ],
       [
         "Yönetim Komisyon Sonrası Getiri",
-        "%6,64"
+        "%4,83"
       ],
       [
         "Net Getiri (Stopaj Sonrası)",
-        "%5,48"
+        "%3,99"
       ],
       [
         "Mevduat Eşleniği",
-        "%7,31"
+        "%5,32"
       ],
       [
         "Ortalama Vade (Yıl)",
-        "2,22"
+        "0,60"
       ]
     ],
-    "kaynak": "Elmas Öztürk (02.11.2026 mail/tablo). Otomatik hesap kalibre edilene kadar elle: compute_anz_table.js girdi kolonlarının anlamı netleşmeden güvenilir değil (bkz. README)."
+    "kaynak": "Elmas Öztürk (25.12.2026 mail/tablo). Otomatik hesap kalibre edilene kadar elle: compute_anz_table.js girdi kolonlarının anlamı netleşmeden güvenilir değil (bkz. README)."
   },
   "taxTable": {
     "title": "Vergi Oranı",
@@ -185,19 +185,23 @@
     "items": [
       {
         "label": "Vadeli Mevduat (Döviz)",
-        "pct": 44
+        "pct": 45
       },
       {
         "label": "Kamu Dış Borçlanma Araçları",
-        "pct": 31
+        "pct": 26
       },
       {
         "label": "Katılma Hesabı (Döviz)",
-        "pct": 25
+        "pct": 21
+      },
+      {
+        "label": "Vadeli İşlemler Nakit Teminatı",
+        "pct": 8
       }
     ]
   },
   "chartTitle": "ATA Eurobond Fonu vs. USD Mevduat",
   "chartCurrency": "USD",
-  "portfoyDagilimTarihi": "2026-12-17"
+  "portfoyDagilimTarihi": "2026-12-28"
 }

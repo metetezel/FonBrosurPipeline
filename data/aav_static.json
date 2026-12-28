@@ -13,7 +13,7 @@
     ],
     [
       "Net Varlık Tutarı",
-      "225.811.565 TL"
+      "187.675.627 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -74,22 +74,22 @@
       {
         "label": "Haftalık",
         "values": [
-          "-%0,93",
-          "-%1,16"
+          "%1,31",
+          "-%0,21"
         ]
       },
       {
         "label": "Aylık",
         "values": [
-          "-%8,35",
-          "-%7,97"
+          "%3,13",
+          "%1,04"
         ]
       },
       {
         "label": "Yılbaşından Beri",
         "values": [
-          "%4,60",
-          "-%3,32"
+          "%8,30",
+          "-%0,00"
         ]
       },
       {
@@ -120,16 +120,12 @@
   "assetAllocation": [
     {
       "label": "Hisse Senedi",
-      "pct": 88
-    },
-    {
-      "label": "Ters Repo",
-      "pct": 9
+      "pct": 93
     },
     {
       "label": "Vadeli İşlemler Nakit Teminatı",
-      "pct": 3
+      "pct": 7
     }
   ],
-  "portfoyDagilimTarihi": "2026-12-17"
+  "portfoyDagilimTarihi": "2026-12-28"
 }

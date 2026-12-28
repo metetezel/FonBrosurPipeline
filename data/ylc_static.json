@@ -13,7 +13,7 @@
     ],
     [
       "Net Varlık Tutarı",
-      "56.997.312 TL"
+      "58.767.108 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -115,20 +115,16 @@
   "assetAllocation": [
     {
       "label": "Yabancı Hisse Senedi",
-      "pct": 65
+      "pct": 69
     },
     {
       "label": "Hisse Senedi",
-      "pct": 26
+      "pct": 24
     },
     {
       "label": "Vadeli İşlemler Nakit Teminatı",
-      "pct": 8
-    },
-    {
-      "label": "Diğer",
-      "pct": 1
+      "pct": 7
     }
   ],
-  "portfoyDagilimTarihi": "2026-12-17"
+  "portfoyDagilimTarihi": "2026-12-28"
 }

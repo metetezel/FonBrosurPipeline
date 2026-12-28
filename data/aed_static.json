@@ -13,7 +13,7 @@
     ],
     [
       "Net Varlık Tutarı",
-      "49.483.112 TL"
+      "50.450.678 TL"
     ],
     [
       "Yönetim Komisyonu",
@@ -76,25 +76,25 @@
       {
         "label": "Haftalık",
         "values": [
-          "-%0,54",
-          "-%0,67",
-          "%0,59"
+          "%0,75",
+          "%0,03",
+          "%0,60"
         ]
       },
       {
         "label": "Aylık",
         "values": [
-          "-%4,85",
-          "-%4,21",
-          "%2,83"
+          "%3,35",
+          "%1,33",
+          "%2,78"
         ]
       },
       {
         "label": "Yıllık",
         "values": [
-          "%19,06",
-          "%8,41",
-          "%44,58"
+          "%20,86",
+          "%9,24",
+          "%44,52"
         ]
       },
       {
@@ -119,20 +119,20 @@
   "assetAllocation": [
     {
       "label": "Hisse Senedi",
-      "pct": 58
+      "pct": 56
     },
     {
-      "label": "Takasbank Para Piyasası",
+      "label": "Ters Repo",
       "pct": 18
     },
     {
       "label": "Vadeli İşlemler Nakit Teminatı",
-      "pct": 14
+      "pct": 16
     },
     {
       "label": "Devlet Tahvili",
       "pct": 10
     }
   ],
-  "portfoyDagilimTarihi": "2026-12-17"
+  "portfoyDagilimTarihi": "2026-12-28"
 }
